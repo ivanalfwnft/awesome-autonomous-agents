@@ -7,7 +7,7 @@ An experimental playground for testing Sphere SDK capabilities and autonomous ag
 ## 🎯 Project Overview
 
 - **Track**: Autonomous Agents
-- **Category**: Game
+- **Category**: Autonomous Agents 🤖
 - **Build Path**: Hybrid API/UI automation
 - **Agentic**: YES - Contains autonomous agents that operate independently
 - **AstridOS**: PLANNED - Integration will be implemented in Phase 2
