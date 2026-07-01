@@ -1,0 +1,49 @@
+{
+  "project_id": "proj_1234567890",
+  "form_status": {
+    "name": "My Awesome dApp",
+    "slug": "my-awesome-dapp",
+    "tagline": "Autonomous Economic Agent Playground",
+    "description": "An experimental playground for testing Sphere SDK capabilities and autonomous agent interactions. This project demonstrates the power of decentralized economic agents that can trade, negotiate, and settle peer-to-peer without human intervention. Built with stealth automation and hybrid API/UI approach using CloakBrowser and Sphere SDK.",
+    "category": "Game",
+    "accent_color": "#FF6F00",
+    "tags": [
+      "PVP",
+      "AUTONOMOUS",
+      "SDK",
+      "TESTING",
+      "HYBRID"
+    ],
+    "media_assets": {
+      "logo": {
+        "status": "GENERATED",
+        "specifications": "PNG/JPEG/WEBP/SVG+XML, max 1MB, 1024x1024",
+        "path": "/home/ubuntu/unicity_operations/assets/logo.png"
+      },
+      "banner": {
+        "status": "GENERATED",
+        "specifications": "PNG/JPEG/WEBP, max 3MB, 1920x640",
+        "path": "/home/ubuntu/unicity_operations/assets/banner.png"
+      },
+      "screenshots": {
+        "status": "1/5_UPLOADED",
+        "specifications": "PNG/JPEG/WEBP, max 3MB each",
+        "path": "/home/ubuntu/unicity_operations/assets/screenshot1.png"
+      }
+    }
+  },
+  "required_actions": [
+    "\u2705 Correct project name typo (dAp -> dApp)",
+    "\u2705 Fill in tagline field",
+    "\u2705 Complete detailed description",
+    "\u2705 Upload logo asset",
+    "\u2705 Upload banner asset",
+    "\u2705 Add minimum 1 screenshot",
+    "\u23f3 Click 'Create Project' button"
+  ],
+  "xp_impact": {
+    "completion_bonus": 1000,
+    "quality_bonus": "Up to 2000 XP for professional presentation",
+    "total_potential_from_form": 3000
+  }
+}
