@@ -23,8 +23,8 @@ An experimental playground for testing Sphere SDK capabilities and autonomous ag
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/unicity-sphere/my-awesome-dapp.git
-   cd my-awesome-dapp
+   git clone https://github.com/unicity-sphere/awesome-autonomous-agents.git
+   cd awesome-autonomous-agents
    ```
 
 2. Install dependencies:
@@ -51,7 +51,7 @@ An experimental playground for testing Sphere SDK capabilities and autonomous ag
 ## 📁 Project Structure
 
 ```
-my-awesome-dapp/
+awesome-autonomous-agents/
 ├── assets/
 │   ├── logo.png
 │   ├── banner.png
